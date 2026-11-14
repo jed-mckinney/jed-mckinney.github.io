@@ -9,7 +9,7 @@ redirect_from:
   - "/artwork/5327187-An Infrared Perspective.html"
 ---
 
-I am an observational astronomer who uses telescopes like JWST, ALMA, and the VLA to uncover the gas and dust from which stars are born and black holes grow. Much of my work happens at infrared and radio wavelengths, where dust-obscured star formation and black hole accretion are revealed. In collaboration with my theorist colleagues, I also use simulations to test and refine our theories of dust. 
+I am an observational astronomer who uses telescopes like JWST, ALMA, and the VLA to uncover the gas and dust from which stars are born and black holes grow. Much of my work happens at infrared and radio wavelengths, where dust-obscured star formation and black hole accretion are revealed. In collaboration with my theorist colleagues, I also use simulations to test and refine our theories of dust and galaxy formation. 
 
 ## Focus & Goals
 
@@ -50,7 +50,7 @@ My students/mentees and I worked hard to calibrate, reduce, and analyze these da
 
 The infrared is a rich regime of the electromagnetic spectrum host to bright signatures of star-formation, supermassive black hole accretion, and the molecular gas in galaxies. I use telescopes like JWST and ALMA to spectroscopically and photometrically characterize these galaxy components. By targeting galaxies near and far I work with my collaborators to understand how over time cold gas is transformed into stars and supermassive black holes, and how in turn, these energetic processes shape the future of gas consumption.
 
-I am a science affiliate and Galaxy Evolution Working Group co-lead for [The PRobe far-Infrared Mission for Astrophysics](https://prima.ipac.caltech.edu), or PRIMA for short. PRIMA was recently selected by NASA to advance to Phase B. This cryogenically-cooled, far-infrared space observatory could be launched as early as 2033. PRIMA will fill the observing gap between JWST's longest wavelength coverage and ALMA's shortest.
+I am a science affiliate and Galaxy Evolution Working Group co-lead for PRIMA: [The PRobe far-Infrared Mission for Astrophysics](https://prima.ipac.caltech.edu). PRIMA was recently selected by NASA to advance to Phase B, a major milestone towards launch in 2033. PRIMA is a cryogenically-cooled, far-infrared space observatory operating from 25-250 microns. PRIMA will fill the observing gap between JWST's longest wavelength coverage and ALMA's shortest, and bring the obscured Universe into a new statistical regime.
 
 
 ## Recent Publications

@@ -8,7 +8,7 @@ redirect_from:
 
 ![Virginia Vanicek and Marcela Camberos Murillo presenting their research](/assets/img/group-urf.jpg)
 
-Virginia Vanicek (left) and Marcela Camberos Murillo (right) presenting their research on the LRS sample of z~1-2 dusty star-forming galaxy and AGN at UT Austin's Undergraduate Research Forum. Virginia is now a 1st year graduate student at UMd. Marcela is applying to grad school now.
+Virginia Vanicek (left) and Marcela Camberos Murillo (right) presenting their research on the JWST LRS sample of z~1-2 dusty star-forming galaxy and AGN at UT Austin's Undergraduate Research Forum. Virginia is now a 1st year graduate student at UMd. Marcela will be applying to grad school soon.
 {: .caption}
 
 **Mentoring** is one of the most meaningful aspects of my day-to-day role as an Astronomer. Here is a list of my current and former mentees.
@@ -19,7 +19,7 @@ Virginia Vanicek (left) and Marcela Camberos Murillo (right) presenting their re
 - **Virginia Vanicek**, Former UT undergrad, now 1st year grad student at UMd with the NSF GRFP.
 - **Cassidy Novack**, Former Whitman undergrad and UT summer research student, now post-bacc at NRAO.
 - **Marcela Camberos Murillo**, UT undergrad
-- **[Dhruv Zimmerman](https://astro.ufl.edu/directory/dhruv-zimmerman/)**, UF grad, worked with me at UT for a 6 month pre-doc
+- **[Dhruv Zimmerman](https://astro.ufl.edu/directory/dhruv-zimmerman/)**, UF grad and UT pre-doc, applying to postdocs
 - **Elaine Gammon**, UGA undergrad and UT REU, now NSF GRFP @ UW
 {: .people}
 
@@ -40,6 +40,8 @@ Through organizations like [choir](https://www.choircollaboration.com/home) and 
 
 - [Prof. Arianna Long](https://astro.washington.edu/people/arianna-long) (UW)
 - [Dr. Erini Lambrides](https://erinilambrides.com) (NASA Goddard)
+- [Dr. Olivia Cooper](https://0cooper.github.io/#about) (CU Boulder)
+- [Dr. Lindsay House](https://lindsay.house) (UChicago, SkAI)
 - [Prof. Sinclaire Manning](https://sinclairemanning.com) (UMass)
 - [Dr. Gourav Khullar](https://astrokhullar.squarespace.com/) (UW)
 - [Dr. Taylor Hutchison](https://aibhleog.github.io/) (UT)
